@@ -1,0 +1,54 @@
+#paisaje{
+    position: relative;
+    width: 1920px;
+    height: 1152px;
+    border: 1px solid black;
+    background-color: pink;
+    background-image: url(../imgs/bg.jpg);
+    margin:0 auto;
+    overflow: hidden;
+
+}
+
+.item{
+    position: absolute;
+    height: auto;
+}
+/*
+#deco_01{
+    
+    top: 746px;
+    left: 680px;
+    width: 10%;
+    
+    
+}
+#deco_02{
+    
+    top: 650px;
+    left: 1793px;
+    width: 4%;
+    
+}
+#deco_03{
+    
+    top: 580px;
+    left: 1780px;
+    width: 5%;
+    
+}
+#deco_04{
+    
+    top: 950px;
+    left: 620px;
+    width: 8%;
+    
+}
+#deco_05{
+    
+    top: 961px;
+    left: 850px;
+    width: 5%;
+    
+}
+*/
